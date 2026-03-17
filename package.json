@@ -1,0 +1,8 @@
+{
+  "name": "leap-year-checker",
+  "version": "1.0.0",
+  "description": "API to check if year is leap year",
+  "main": "index.js",
+  "scripts": { "start": "node index.js" },
+  "license": "MIT"
+}
