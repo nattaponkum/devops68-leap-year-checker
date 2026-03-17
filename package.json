@@ -1,5 +1,5 @@
 {
-  "name": "leap-year-checker",
+  "name": "devops68-leap-year-checker",
   "version": "1.0.0",
   "description": "API to check if year is leap year",
   "main": "index.js",
